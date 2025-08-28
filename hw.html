@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="add"></p>
+    <p id="subtract"></p>
+    <p id="multiply"></p>
+    <p id="division"></p>
+
+    <script>
+        var a, b;
+        a = 6;
+        b = 2;
+
+        w = a+b;
+        x = a-b;
+        y = a*b;
+        z = a/b;
+
+        document.getElementById("add").innerHTML = "6 + 2 is " + w
+        document.getElementById("subtract").innerHTML = "6 - 2 is " + x
+        document.getElementById("multiply").innerHTML = "6 * 2 is " + y
+        document.getElementById("division").innerHTML = "6 / 2 is " + z
+    </script>
+</body>
+</html>
